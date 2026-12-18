@@ -1,6 +1,5 @@
 const { test: base, expect } = require('@playwright/test');
 
-// Не позволяем тестам случайно обратиться к реальному API.
 const test = base.extend({
   page: async ({ page }, use) => {
     const unexpected = [];
