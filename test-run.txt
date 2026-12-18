@@ -1,0 +1,24 @@
+> bookshelf@1.0.0 test
+> playwright test --reporter=list,html
+
+
+Running 16 tests using 1 worker
+
+  ✓   1 tests/book.spec.js:8:1 › Книга отображается полностью (420ms)
+  ✓   2 tests/book.spec.js:21:1 › Год отсутствует → показываем «—» (241ms)
+  ✓   3 tests/book.spec.js:29:1 › Ссылка «← К списку» ведёт на /books.html (414ms)
+  ✓   4 tests/book.spec.js:41:1 › 404 → книга не найдена (240ms)
+  ✓   5 tests/books.spec.js:6:1 › Пустой список → заглушка (350ms)
+  ✓   6 tests/books.spec.js:17:1 › Две книги → правильные данные в карточках (406ms)
+  ✓   7 tests/books.spec.js:31:1 › 500 → сообщение об ошибке (251ms)
+  ✓   8 tests/books.spec.js:42:1 › Клик на книгу → переход на /book.html?id=42 (325ms)
+  ✓   9 tests/books.spec.js:53:1 › Ссылка добавления книги открывает форму (264ms)
+  ✓  10 tests/login.spec.js:9:1 › Успешный вход → список книг, токен сохранён (544ms)
+  ✓  11 tests/login.spec.js:28:1 › 401 → сообщение о неверном email или пароле (382ms)
+  ✓  12 tests/login.spec.js:41:1 › Ошибка сети → сообщение об ошибке (326ms)
+  ✓  13 tests/new-book.spec.js:8:1 › Успешное создание → редирект на /books.html (327ms)
+  ✓  14 tests/new-book.spec.js:21:1 › POST уходит с правильным телом, year — число (278ms)
+  ✓  15 tests/new-book.spec.js:40:1 › Необязательный год → POST отправляет null (305ms)
+  ✓  16 tests/new-book.spec.js:59:1 › 400 → сообщение сервера, форма остаётся открытой (454ms)
+
+  16 passed (7.3s)
