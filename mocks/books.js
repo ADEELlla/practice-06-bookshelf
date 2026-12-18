@@ -1,4 +1,3 @@
-// Проверяем метод, чтобы GET и POST одного URL не перехватывали друг друга.
 async function mockResponse(page, url, method, status, json) {
   await page.route(url, async route => {
     if (route.request().method() !== method) {
